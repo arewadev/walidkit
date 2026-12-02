@@ -1,0 +1,6 @@
+{
+  "name": "DESIGNOS",
+  "description": "Professional UI/UX Design Software with Infinite Canvas, Vector Tools, Auto Layout, Interactive Prototyping, Code Export, and AI Design Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
